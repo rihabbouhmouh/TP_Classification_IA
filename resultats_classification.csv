@@ -1,0 +1,7 @@
+Algorithme,Exactitude,Exactitude (%)
+KNN,1.0,100.0
+SVM,1.0,100.0
+Decision Tree,1.0,100.0
+Random Forest,1.0,100.0
+Logistic Regression,1.0,100.0
+Naive Bayes,0.9777777777777777,97.77777777777777
